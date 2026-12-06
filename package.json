@@ -1,0 +1,18 @@
+{
+  "name": "katex-safe-markdown",
+  "version": "0.1.0",
+  "description": "Markdown + KaTeX 安全渲染：先把公式抽成占位符再解析，彻底避免 Markdown 吃掉 LaTeX 定界符与相邻 $ 跨句错配",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": { ".": "./src/index.js" },
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test test/" },
+  "keywords": ["katex", "markdown", "latex", "math", "marked", "renderer"],
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "peerDependencies": { "marked": ">=4", "katex": ">=0.16" },
+  "peerDependenciesMeta": { "marked": { "optional": true }, "katex": { "optional": true } },
+  "repository": { "type": "git", "url": "git+https://github.com/Zenythos/katex-safe-markdown.git" },
+  "author": "Zenythos",
+  "sideEffects": false
+}
